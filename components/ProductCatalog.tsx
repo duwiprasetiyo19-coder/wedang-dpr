@@ -96,6 +96,9 @@ export default function ProductCatalog({
                 dengan rempah pilihan dari lereng Merapi-Menoreh Magelang dan
                 racikan keraton Yogyakarta.
               </p>
+              <p className="mt-2 inline-block rounded-full bg-[#F5C57A]/20 px-3 py-1 text-xs font-medium text-[#F5C57A]">
+                Outlet Utama: Jl. Pemuda Magelang &bull; Cabang Malioboro Jogja
+              </p>
             </div>
             <div className="rounded-xl border border-[#F5C57A]/30 bg-[#3B1D0D]/60 px-4 py-3 text-xs">
               <p className="font-semibold text-[#F5C57A]">Status Layanan</p>
